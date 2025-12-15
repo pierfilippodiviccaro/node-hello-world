@@ -1,0 +1,16 @@
+{
+  "name": "miao",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "miao corporation",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch ./app.js"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2"
+  }
+}
